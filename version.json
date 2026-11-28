@@ -1,0 +1,17 @@
+{
+    "version":  "0.19.3",
+    "released_at":  "2026-11-29T00:44:59+08:00",
+    "notes":  "首次公开发布：侧栏会话管理（搜索/置顶/重命名/归档/删除）、窗口焦点修复、更新链路改为全量包",
+    "patch":  {
+                  "web":  {
+                              "url":  "https://github.com/zp5716/Clerk-agent-releases/releases/download/v0.19.3/web-0.19.3.zip",
+                              "size":  44498,
+                              "sha256":  "cce666866cb24ca15601dbc364edd8ab8b7782cc10823d0d3ec260153f86bb0d"
+                          }
+              },
+    "full":  {
+                 "url":  "https://github.com/zp5716/Clerk-agent-releases/releases/download/v0.19.3/Clerk-0.19.3.zip",
+                 "size":  151233527,
+                 "sha256":  "b0c6cc1026fce6cbd867f8b10cc2c2005b2111432094c5d0bf77745eee3eff7f"
+             }
+}
